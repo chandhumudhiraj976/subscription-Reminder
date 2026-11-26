@@ -1,0 +1,37 @@
+id,name,cost,currency,frequency,category,renewal_date,reminder_days,auto_renew,status,notes,created_at
+07370376,Netflix 4K Ultra,22.99,USD,Monthly,Entertainment,2026-11-25,7,True,Active,Family streaming plan,2026-11-23 14:26:37
+285313e9,Spotify Premium Family,16.99,USD,Monthly,Entertainment,2026-11-28,7,True,Active,6 member music plan,2026-11-23 14:26:37
+f490b075,Disney+ Bundle (Hulu/ESPN),24.99,USD,Monthly,Entertainment,2026-12-02,7,True,Active,Ad-free trio,2026-11-23 14:26:37
+eb5575a4,HBO Max Annual,149.99,USD,Yearly,Entertainment,2027-04-15,7,True,Active,Billed annually with 16% discount,2026-11-23 14:26:37
+0c88ff72,YouTube Premium Student,7.99,USD,Monthly,Entertainment,2026-11-20,7,True,Active,Overdue payment retry required,2026-11-23 14:26:37
+82a7460d,PlayStation Plus Extra,39.99,USD,Quarterly,Entertainment,2027-01-10,7,True,Active,Quarterly gaming catalog,2026-11-23 14:26:37
+4236e5f0,Crunchyroll Mega Fan,9.99,USD,Monthly,Entertainment,2026-12-14,7,True,Active,Anime streaming,2026-11-23 14:26:37
+07862ccc,Nintendo Switch Online,19.99,USD,Yearly,Entertainment,2027-08-20,7,True,Active,Individual annual plan,2026-11-23 14:26:37
+73c416f7,GitHub Copilot Individual,10.0,USD,Monthly,Software & Cloud,2026-11-24,7,True,Active,AI code assistant (due tomorrow),2026-11-23 14:26:37
+4fec93ab,OpenAI ChatGPT Plus,20.0,USD,Monthly,Software & Cloud,2026-12-01,7,True,Active,GPT-4 and advanced reasoning,2026-11-23 14:26:37
+e952dadc,Claude Pro Subscription,20.0,USD,Monthly,Software & Cloud,2026-12-05,7,True,Active,Anthropic AI subscription,2026-11-23 14:26:37
+ac777351,AWS Production Tier,249.5,USD,Monthly,Software & Cloud,2026-11-30,7,True,Active,EC2 and RDS cloud hosting,2026-11-23 14:26:37
+864c534f,Adobe Creative Cloud All Apps,59.99,USD,Monthly,Software & Cloud,2026-12-18,7,True,Active,Design and editing suite,2026-11-23 14:26:37
+55877f6a,JetBrains All Products Pack,289.0,USD,Yearly,Software & Cloud,2027-02-28,7,True,Active,Annual IDE development license,2026-11-23 14:26:37
+d239e336,Google One 2TB Cloud Storage,99.99,USD,Yearly,Software & Cloud,2027-06-15,7,True,Active,Google Drive and Photos backup,2026-11-23 14:26:37
+ab76d6b0,1Password Family Vault,59.88,USD,Yearly,Software & Cloud,2027-05-10,7,True,Active,Secure credential manager,2026-11-23 14:26:37
+699658c2,Notion Plus & AI Add-on,18.0,USD,Monthly,Software & Cloud,2026-12-09,7,True,Active,Workspace and documentation,2026-11-23 14:26:37
+c4ee131c,NordVPN 2-Year Plan,89.0,USD,Yearly,Software & Cloud,2026-11-15,7,False,Active,Expired 8 days ago - manual renewal needed,2026-11-23 14:26:37
+d66aae4e,Home Fiber Broadband (1 Gbps),75.0,USD,Monthly,Utilities,2026-12-01,7,True,Active,ISP monthly billing,2026-11-23 14:26:37
+c89cb4b9,Mobile Unlimited 5G Plan,45.0,USD,Monthly,Utilities,2026-12-10,7,True,Active,Cellular phone contract,2026-11-23 14:26:37
+7de1a7c3,iCloud+ 50GB Storage,0.99,USD,Monthly,Utilities,2026-12-12,7,True,Active,Micro-spend boundary test,2026-11-23 14:26:37
+df7f29c4,Electricity Budget Billing,120.0,USD,Monthly,Utilities,2026-11-27,7,True,Active,Fixed utility installment,2026-11-23 14:26:37
+aee3c52e,Equinox Elite Gym Pass,180.0,USD,Monthly,Health & Fitness,2026-12-01,7,True,Active,High cost fitness club,2026-11-23 14:26:37
+78e17edf,Strava Premium Athlete,79.99,USD,Yearly,Health & Fitness,2027-09-01,7,True,Active,Cycling and running GPS analytics,2026-11-23 14:26:37
+132283b9,Headspace Mindfulness App,69.99,USD,Yearly,Health & Fitness,2026-11-18,7,False,Active,Overdue - auto-renew turned off,2026-11-23 14:26:37
+bfdc7ccf,MyFitnessPal Premium,19.99,USD,Monthly,Health & Fitness,2026-12-22,7,True,Active,Nutrition and macro tracking,2026-11-23 14:26:37
+28946de1,Weekly Personal Training Session,65.0,USD,Weekly,Health & Fitness,2026-11-26,7,True,Active,Weekly coaching check-in,2026-11-23 14:26:37
+0e29ea0d,Harvard Business Review Digital,12.0,USD,Monthly,Work & Education,2026-12-15,7,True,Active,Monthly business journal,2026-11-23 14:26:37
+90572815,Coursera Plus Annual,399.0,USD,Yearly,Work & Education,2027-03-01,7,True,Active,Unlimited professional certificates,2026-11-23 14:26:37
+c0b2dd96,Duolingo Super Family,119.99,USD,Yearly,Work & Education,2027-07-22,7,True,Active,Language learning subscription,2026-11-23 14:26:37
+9051b6e3,Medium Membership,5.0,USD,Monthly,Work & Education,2026-12-04,7,True,Active,Tech and engineering articles,2026-11-23 14:26:37
+dd040d07,HelloFresh Family Meal Box,69.5,USD,Weekly,Personal & Lifestyle,2026-11-29,7,True,Active,Weekly dinner ingredient delivery,2026-11-23 14:26:37
+5d8f540f,Blue Bottle Specialty Coffee Club,22.0,USD,Monthly,Personal & Lifestyle,2026-12-08,7,True,Active,Artisan coffee beans,2026-11-23 14:26:37
+5374159e,Audible Premium Plus,14.95,USD,Monthly,Personal & Lifestyle,2026-12-11,7,True,Active,Audiobook credit per month,2026-11-23 14:26:37
+156d6ba4,The New York Times All Access,4.0,USD,Monthly,Personal & Lifestyle,2026-12-03,7,True,Active,Promotional rate news access,2026-11-23 14:26:37
+e5dc3ae5,MasterClass Annual Pass,120.0,USD,Yearly,Personal & Lifestyle,2027-01-20,7,False,Paused,Annual subscription - paused status,2026-11-23 14:26:37

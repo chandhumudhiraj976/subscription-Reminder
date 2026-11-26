@@ -1,0 +1,67 @@
+================================================================================
+                   SUBSCRIPTION REMINDER - SYSTEM AUDIT LOG                     
+================================================================================
+Generated At    : 2026-11-23 14:37:02
+Reference Date  : 2026-11-23
+Total Entities  : 36
+Monthly Outflow : $1,670.28
+Annual Outflow  : $20,043.22
+--------------------------------------------------------------------------------
+STATUS SUMMARY:
+  [+] Active Subscriptions       : 25
+  [!] Expiring Within 7 Days     : 7
+  [X] Overdue Subscriptions      : 3
+  [-] Paused / Suspended         : 1
+--------------------------------------------------------------------------------
+ACTIVE SYSTEM ALERTS & THRESHOLD BREACHES:
+  01. [CRITICAL] Overdue Payment: YouTube Premium Student: Renewal was due 3 day(s) ago on 2026-11-20 ($7.99 USD).
+  02. [CRITICAL] Overdue Payment: NordVPN 2-Year Plan: Renewal was due 8 day(s) ago on 2026-11-15 ($89.00 USD).
+  03. [CRITICAL] Overdue Payment: Headspace Mindfulness App: Renewal was due 5 day(s) ago on 2026-11-18 ($69.99 USD).
+  04. [WARNING] Immediate Renewal: Netflix 4K Ultra: Renews in 2 day(s) (2026-11-25) for $22.99 USD.
+  05. [WARNING] Immediate Renewal: GitHub Copilot Individual: Renews in 1 day(s) (2026-11-24) for $10.00 USD.
+  06. [INFO] High Expense Anomaly: AWS Production Tier: Monthly cost of $249.50 is significantly higher than the average subscription spend ($47.72).
+  07. [INFO] High Expense Anomaly: Electricity Budget Billing: Monthly cost of $120.00 is significantly higher than the average subscription spend ($47.72).
+  08. [INFO] High Expense Anomaly: Equinox Elite Gym Pass: Monthly cost of $180.00 is significantly higher than the average subscription spend ($47.72).
+  09. [INFO] High Expense Anomaly: Weekly Personal Training Session: Monthly cost of $281.67 is significantly higher than the average subscription spend ($47.72).
+  10. [INFO] High Expense Anomaly: HelloFresh Family Meal Box: Monthly cost of $301.17 is significantly higher than the average subscription spend ($47.72).
+--------------------------------------------------------------------------------
+INVENTORY AUDIT TRAIL:
+  [07370376] Netflix 4K Ultra          | Entertainment      | $  22.99 Monthly   | Next: 2026-11-25 (in 2d        ) | Status: Expiring Soon | AutoRenew: True
+  [285313e9] Spotify Premium Family    | Entertainment      | $  16.99 Monthly   | Next: 2026-11-28 (in 5d        ) | Status: Expiring Soon | AutoRenew: True
+  [f490b075] Disney+ Bundle (Hulu/ESPN) | Entertainment      | $  24.99 Monthly   | Next: 2026-12-02 (in 9d        ) | Status: Active        | AutoRenew: True
+  [eb5575a4] HBO Max Annual            | Entertainment      | $ 149.99 Yearly    | Next: 2027-04-15 (in 143d      ) | Status: Active        | AutoRenew: True
+  [0c88ff72] YouTube Premium Student   | Entertainment      | $   7.99 Monthly   | Next: 2026-11-20 (3d OVERDUE   ) | Status: Overdue       | AutoRenew: True
+  [82a7460d] PlayStation Plus Extra    | Entertainment      | $  39.99 Quarterly | Next: 2027-01-10 (in 48d       ) | Status: Active        | AutoRenew: True
+  [4236e5f0] Crunchyroll Mega Fan      | Entertainment      | $   9.99 Monthly   | Next: 2026-12-14 (in 21d       ) | Status: Active        | AutoRenew: True
+  [07862ccc] Nintendo Switch Online    | Entertainment      | $  19.99 Yearly    | Next: 2027-08-20 (in 270d      ) | Status: Active        | AutoRenew: True
+  [73c416f7] GitHub Copilot Individual | Software & Cloud   | $  10.00 Monthly   | Next: 2026-11-24 (in 1d        ) | Status: Expiring Soon | AutoRenew: True
+  [4fec93ab] OpenAI ChatGPT Plus       | Software & Cloud   | $  20.00 Monthly   | Next: 2026-12-01 (in 8d        ) | Status: Active        | AutoRenew: True
+  [e952dadc] Claude Pro Subscription   | Software & Cloud   | $  20.00 Monthly   | Next: 2026-12-05 (in 12d       ) | Status: Active        | AutoRenew: True
+  [ac777351] AWS Production Tier       | Software & Cloud   | $ 249.50 Monthly   | Next: 2026-11-30 (in 7d        ) | Status: Expiring Soon | AutoRenew: True
+  [864c534f] Adobe Creative Cloud All Apps | Software & Cloud   | $  59.99 Monthly   | Next: 2026-12-18 (in 25d       ) | Status: Active        | AutoRenew: True
+  [55877f6a] JetBrains All Products Pack | Software & Cloud   | $ 289.00 Yearly    | Next: 2027-02-28 (in 97d       ) | Status: Active        | AutoRenew: True
+  [d239e336] Google One 2TB Cloud Storage | Software & Cloud   | $  99.99 Yearly    | Next: 2027-06-15 (in 204d      ) | Status: Active        | AutoRenew: True
+  [ab76d6b0] 1Password Family Vault    | Software & Cloud   | $  59.88 Yearly    | Next: 2027-05-10 (in 168d      ) | Status: Active        | AutoRenew: True
+  [699658c2] Notion Plus & AI Add-on   | Software & Cloud   | $  18.00 Monthly   | Next: 2026-12-09 (in 16d       ) | Status: Active        | AutoRenew: True
+  [c4ee131c] NordVPN 2-Year Plan       | Software & Cloud   | $  89.00 Yearly    | Next: 2026-11-15 (8d OVERDUE   ) | Status: Overdue       | AutoRenew: False
+  [d66aae4e] Home Fiber Broadband (1 Gbps) | Utilities          | $  75.00 Monthly   | Next: 2026-12-01 (in 8d        ) | Status: Active        | AutoRenew: True
+  [c89cb4b9] Mobile Unlimited 5G Plan  | Utilities          | $  45.00 Monthly   | Next: 2026-12-10 (in 17d       ) | Status: Active        | AutoRenew: True
+  [7de1a7c3] iCloud+ 50GB Storage      | Utilities          | $   0.99 Monthly   | Next: 2026-12-12 (in 19d       ) | Status: Active        | AutoRenew: True
+  [df7f29c4] Electricity Budget Billing | Utilities          | $ 120.00 Monthly   | Next: 2026-11-27 (in 4d        ) | Status: Expiring Soon | AutoRenew: True
+  [aee3c52e] Equinox Elite Gym Pass    | Health & Fitness   | $ 180.00 Monthly   | Next: 2026-12-01 (in 8d        ) | Status: Active        | AutoRenew: True
+  [78e17edf] Strava Premium Athlete    | Health & Fitness   | $  79.99 Yearly    | Next: 2027-09-01 (in 282d      ) | Status: Active        | AutoRenew: True
+  [132283b9] Headspace Mindfulness App | Health & Fitness   | $  69.99 Yearly    | Next: 2026-11-18 (5d OVERDUE   ) | Status: Overdue       | AutoRenew: False
+  [bfdc7ccf] MyFitnessPal Premium      | Health & Fitness   | $  19.99 Monthly   | Next: 2026-12-22 (in 29d       ) | Status: Active        | AutoRenew: True
+  [28946de1] Weekly Personal Training Session | Health & Fitness   | $  65.00 Weekly    | Next: 2026-11-26 (in 3d        ) | Status: Expiring Soon | AutoRenew: True
+  [0e29ea0d] Harvard Business Review Digital | Work & Education   | $  12.00 Monthly   | Next: 2026-12-15 (in 22d       ) | Status: Active        | AutoRenew: True
+  [90572815] Coursera Plus Annual      | Work & Education   | $ 399.00 Yearly    | Next: 2027-03-01 (in 98d       ) | Status: Active        | AutoRenew: True
+  [c0b2dd96] Duolingo Super Family     | Work & Education   | $ 119.99 Yearly    | Next: 2027-07-22 (in 241d      ) | Status: Active        | AutoRenew: True
+  [9051b6e3] Medium Membership         | Work & Education   | $   5.00 Monthly   | Next: 2026-12-04 (in 11d       ) | Status: Active        | AutoRenew: True
+  [dd040d07] HelloFresh Family Meal Box | Personal & Lifestyle | $  69.50 Weekly    | Next: 2026-11-29 (in 6d        ) | Status: Expiring Soon | AutoRenew: True
+  [5d8f540f] Blue Bottle Specialty Coffee Club | Personal & Lifestyle | $  22.00 Monthly   | Next: 2026-12-08 (in 15d       ) | Status: Active        | AutoRenew: True
+  [5374159e] Audible Premium Plus      | Personal & Lifestyle | $  14.95 Monthly   | Next: 2026-12-11 (in 18d       ) | Status: Active        | AutoRenew: True
+  [156d6ba4] The New York Times All Access | Personal & Lifestyle | $   4.00 Monthly   | Next: 2026-12-03 (in 10d       ) | Status: Active        | AutoRenew: True
+  [e5dc3ae5] MasterClass Annual Pass   | Personal & Lifestyle | $ 120.00 Yearly    | Next: 2027-01-20 (in 58d       ) | Status: Paused        | AutoRenew: False
+================================================================================
+END OF AUDIT LOG
+================================================================================
